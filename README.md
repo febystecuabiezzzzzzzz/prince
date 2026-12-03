@@ -1,16 +1,44 @@
-# React + Vite
+# TechNova
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Situs profil perusahaan digital yang dibuat dengan React dan Vite. Halaman terdiri
+dari navigasi, pengenalan layanan, daftar layanan, profil tim, formulir konsultasi,
+dan footer.
 
-Currently, two official plugins are available:
+## Menjalankan proyek
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+```sh
+npm ci
+npm run dev
+```
 
-## React Compiler
+Perintah lain yang tersedia:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- `npm run lint` memeriksa kode JavaScript dan JSX dengan ESLint.
+- `npm run build` membuat versi produksi di folder `dist`.
+- `npm run preview` menjalankan pratinjau hasil build.
 
-## Expanding the ESLint configuration
+## Struktur berkas utama
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- `index.html` menyediakan metadata halaman dan elemen `root` untuk React.
+- `src/main.jsx` memasang komponen utama ke DOM dan memuat CSS global.
+- `src/App.jsx` menyusun komponen halaman dalam urutan tampil.
+- `src/components/` berisi komponen navigasi, hero, layanan, tim, kontak, dan footer.
+- `src/App.css` mengatur tata letak, tampilan komponen, dan responsivitas halaman.
+- `src/index.css` menetapkan gaya global, tipografi, fokus keyboard, dan reset dasar.
+- `src/assets/icon1.svg`, `icon2.svg`, dan `icon3.svg` adalah ilustrasi profil tim.
+- `public/` berisi aset statis yang dapat diakses langsung oleh browser.
+- `vite.config.js` mengatur plugin React untuk Vite.
+- `eslint.config.js` mengatur pemeriksaan kualitas kode.
+- `.gitignore` menentukan berkas lokal dan hasil build yang tidak dilacak Git.
+
+## Berkas konfigurasi dependensi
+
+- `package.json` mencatat nama proyek, perintah npm, serta dependensi langsung.
+- `package-lock.json` mengunci versi lengkap dependensi agar instalasi konsisten;
+  berkas ini dibuat dan diperbarui oleh npm, jadi jangan diedit manual.
+- `node_modules/` berisi paket hasil instalasi dan tidak perlu dimasukkan ke Git.
+- `dist/` berisi hasil build produksi dan dapat dibuat kembali dengan `npm run build`.
+
+Berkas gambar biner seperti `src/assets/hero.png` tidak dapat diberi komentar kode;
+fungsinya dijelaskan di dokumentasi ini. Aset template yang tidak dipakai oleh
+komponen saat ini tetap disimpan tanpa mengubah perilaku proyek.

@@ -1,14 +1,17 @@
+// Mengimpor animasi dan ilustrasi anggota tim yang digunakan pada kartu profil.
 import { motion } from "framer-motion";
 import imgIcon1 from "../assets/icon1.svg";
 import imgIcon2 from "../assets/icon2.svg";
 import imgIcon3 from "../assets/icon3.svg";
 
+// Data profil tim yang ditampilkan pada bagian "Tim Kami".
 const teamMembers = [
   { name: "Andi Wijaya", role: "CEO", img: imgIcon1 },
   { name: "Siti Rahma", role: "CTO", img: imgIcon2 },
   { name: "Budi Santoso", role: "CMO", img: imgIcon3 },
 ];
 
+// Menampilkan profil anggota dengan animasi saat kartu masuk ke viewport.
 export default function Team() {
   return (
     <section id="tim" className="section team-section">
@@ -19,6 +22,7 @@ export default function Team() {
           <p className="section-description">Kolaborasi lintas keahlian untuk menciptakan pengalaman digital yang lebih baik.</p>
         </div>
         <div className="team-grid">
+        {/* Setiap kartu muncul satu kali; jeda animasinya mengikuti urutan anggota. */}
         {teamMembers.map((member, i) => (
           <motion.article
             key={member.name}

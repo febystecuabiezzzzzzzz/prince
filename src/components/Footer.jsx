@@ -1,6 +1,8 @@
 import { motion } from "framer-motion";
 
+// Menampilkan merek, tahun terkini, dan tautan kembali ke bagian atas.
 export default function Footer() {
+  // Bagian penutup situs; teks hak cipta dianimasikan saat terlihat.
   return (
     <footer className="footer">
       <div className="container footer-inner">

@@ -1,6 +1,8 @@
 import ServiceCard from './ServiceCard';
 
+// Menyiapkan katalog layanan lalu merender satu kartu untuk setiap item.
 export default function ServicesSection() {
+  // Data ini menjadi sumber judul, deskripsi, dan ikon pada kartu layanan.
   const dataLayanan = [
     { id: 1, title: 'Web Development', description: 'Pengembangan web responsif dan cepat.', icon: '💻' },
     { id: 2, title: 'Mobile Apps', description: 'Aplikasi Android dan iOS berkualitas.', icon: '📱' },
@@ -16,6 +18,7 @@ export default function ServicesSection() {
           <p className="section-description">Dari strategi hingga peluncuran, kami siap membantu mewujudkan kebutuhan digital bisnis Anda.</p>
         </div>
         <div className="grid-3">
+        {/* key membantu React mengenali setiap kartu saat daftar dirender ulang. */}
         {dataLayanan.map((item) => (
           <ServiceCard
             key={item.id}

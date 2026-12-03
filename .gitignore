@@ -1,4 +1,4 @@
-# Logs
+# Abaikan log aplikasi dan keluaran diagnostik package manager.
 logs
 *.log
 npm-debug.log*
@@ -7,12 +7,13 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Abaikan dependensi terpasang dan hasil build yang dapat dibuat ulang.
 node_modules
 dist
 dist-ssr
 *.local
 
-# Editor directories and files
+# Abaikan pengaturan pribadi editor dan berkas khusus sistem operasi.
 .vscode/*
 !.vscode/extensions.json
 .idea

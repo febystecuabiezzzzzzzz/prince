@@ -1,7 +1,10 @@
+// Menampilkan pesan utama, tombol aksi, dan ilustrasi dashboard.
 export default function Hero() {
+  // Bagian hero menjadi pengantar pertama pada halaman.
   return (
     <section id="beranda" className="hero-section">
       <div className="container hero-layout">
+        {/* Kolom teks berisi slogan, deskripsi, dan tautan aksi. */}
         <div className="hero-content">
           <p className="eyebrow"><span className="eyebrow-dot" /> Partner digital untuk bisnis berkembang</p>
           <h1>Ide hebat, jadi <span>solusi digital</span> yang berdampak.</h1>
@@ -17,10 +20,12 @@ export default function Hero() {
             <span>Tim kreatif, hasil yang berarti</span>
           </div>
         </div>
+        {/* Ilustrasi dashboard dibuat dari elemen HTML dan ditata dengan CSS. */}
         <div className="hero-visual" aria-label="Ilustrasi dashboard proyek digital" role="img">
           <div className="visual-orbit orbit-one" />
           <div className="visual-orbit orbit-two" />
           <div className="dashboard-card">
+            {/* Ringkasan metrik dan batang grafik dekoratif. */}
             <div className="dashboard-top"><span className="dashboard-dot" /><span>Project overview</span><span className="dashboard-menu">•••</span></div>
             <div className="dashboard-title">Pertumbuhan digital <span>↗</span></div>
             <p className="dashboard-subtitle">Performa proyek Anda</p>
