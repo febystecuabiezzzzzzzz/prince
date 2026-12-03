@@ -1,8 +1,10 @@
+/* Mengatur lebar maksimum konten dan memusatkannya di halaman. */
 .container {
   width: min(1160px, calc(100% - 48px));
   margin-inline: auto;
 }
 
+/* Membuat header navigasi tetap terlihat di atas saat halaman digulir. */
 .site-header {
   position: sticky;
   top: 0;
@@ -12,6 +14,7 @@
   backdrop-filter: blur(16px);
 }
 
+/* Menyusun logo, menu navigasi, dan tombol header secara horizontal. */
 .navbar {
   min-height: 78px;
   display: flex;
@@ -19,6 +22,7 @@
   justify-content: space-between;
 }
 
+/* Mengatur tampilan nama merek dan ikon logonya. */
 .brand {
   display: inline-flex;
   align-items: center;
@@ -45,6 +49,7 @@
   color: #3157e8;
 }
 
+/* Menata daftar tautan navigasi dan menghapus gaya daftar bawaan. */
 .nav-list {
   display: flex;
   align-items: center;
@@ -54,6 +59,7 @@
   list-style: none;
 }
 
+/* Mengatur tampilan tautan navigasi serta warna saat diarahkan. */
 .nav-link {
   color: #58657a;
   font-size: 0.92rem;
@@ -65,6 +71,7 @@
   color: #3157e8;
 }
 
+/* Menata tombol ajakan pada navigasi dan efek interaksinya. */
 .nav-cta {
   display: inline-flex;
   align-items: center;
@@ -84,6 +91,7 @@
   color: #3157e8;
 }
 
+/* Menyembunyikan tombol menu seluler pada layar lebar. */
 .menu-toggle {
   display: none;
   width: 42px;
@@ -103,6 +111,7 @@
   background: #192844;
 }
 
+/* Membentuk latar dan jarak untuk bagian pembuka halaman. */
 .hero-section {
   position: relative;
   overflow: hidden;
@@ -112,6 +121,7 @@
     linear-gradient(180deg, #fbfcff 0%, #fff 100%);
 }
 
+/* Membagi bagian hero menjadi kolom teks dan visual. */
 .hero-layout {
   display: grid;
   grid-template-columns: 1.03fr 0.97fr;
@@ -124,6 +134,7 @@
   z-index: 1;
 }
 
+/* Menata label kecil di atas judul bagian, termasuk huruf kapitalnya. */
 .eyebrow {
   display: flex;
   align-items: center;
@@ -145,6 +156,7 @@
   box-shadow: 0 0 0 4px rgba(101, 199, 154, 0.14);
 }
 
+/* Mengatur ukuran responsif, lebar, dan tipografi judul utama. */
 .hero-content h1 {
   max-width: 640px;
   margin: 0;
@@ -160,6 +172,7 @@
   color: #3157e8;
 }
 
+/* Membatasi lebar dan mengatur keterbacaan deskripsi hero. */
 .hero-description {
   max-width: 510px;
   margin: 23px 0 0;
@@ -168,6 +181,7 @@
   line-height: 1.8;
 }
 
+/* Menyusun tombol-tombol aksi hero dan memberi jarak dari deskripsi. */
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -176,6 +190,7 @@
   margin-top: 31px;
 }
 
+/* Menetapkan gaya dasar tombol yang dipakai di berbagai bagian. */
 .button {
   display: inline-flex;
   min-height: 49px;
@@ -196,6 +211,7 @@
   transform: translateY(-2px);
 }
 
+/* Memberi warna dan bayangan khusus pada tombol aksi utama. */
 .button-primary {
   background: #3157e8;
   box-shadow: 0 10px 24px rgba(49, 87, 232, 0.2);
@@ -207,6 +223,7 @@
   box-shadow: 0 13px 27px rgba(49, 87, 232, 0.28);
 }
 
+/* Membuat varian tombol sekunder yang tampil lebih ringan. */
 .button-quiet {
   background: transparent;
   color: #3e4c63;
@@ -216,6 +233,7 @@
   background: #f1f4fb;
 }
 
+/* Menyusun bukti sosial dan avatar kecil di bawah tombol hero. */
 .hero-proof {
   display: flex;
   align-items: center;
@@ -226,6 +244,7 @@
   font-weight: 600;
 }
 
+/* Menumpuk avatar agar tampil berderet dan sedikit saling menimpa. */
 .proof-avatars {
   display: inline-flex;
   padding-left: 4px;
@@ -256,6 +275,7 @@
   color: #bd724b;
 }
 
+/* Menjadi area posisi untuk ilustrasi dashboard pada bagian hero. */
 .hero-visual {
   position: relative;
   display: grid;
@@ -263,6 +283,7 @@
   place-items: center;
 }
 
+/* Menggambar lingkaran dekoratif yang mengelilingi ilustrasi. */
 .visual-orbit {
   position: absolute;
   width: min(400px, 90%);
@@ -277,6 +298,7 @@
   border-color: rgba(49, 87, 232, 0.13);
 }
 
+/* Membentuk kartu dashboard beserta efek miring dan bayangannya. */
 .dashboard-card {
   position: relative;
   z-index: 1;
@@ -289,6 +311,7 @@
   transform: rotate(-3deg);
 }
 
+/* Menata baris judul kecil di bagian atas kartu dashboard. */
 .dashboard-top {
   display: flex;
   align-items: center;
@@ -311,6 +334,7 @@
   letter-spacing: 2px;
 }
 
+/* Menyusun judul metrik dashboard dan label statusnya. */
 .dashboard-title {
   display: flex;
   justify-content: space-between;
@@ -324,12 +348,14 @@
   color: #65c79a;
 }
 
+/* Mengatur teks keterangan kecil di bawah judul dashboard. */
 .dashboard-subtitle {
   margin: 5px 0 0;
   color: #9aa5b8;
   font-size: 0.69rem;
 }
 
+/* Menonjolkan angka metrik utama pada kartu dashboard. */
 .dashboard-metric {
   margin-top: 15px;
   color: #25334f;
@@ -345,6 +371,7 @@
   letter-spacing: 0;
 }
 
+/* Membuat area grafik batang dengan garis bantu horizontal. */
 .chart-bars {
   display: flex;
   height: 113px;
@@ -356,6 +383,7 @@
   background: repeating-linear-gradient(to bottom, transparent 0, transparent 27px, #f1f3f8 28px);
 }
 
+/* Menata batang grafik; aturan nth-child berikut memvariasikan tingginya. */
 .chart-bars i {
   flex: 1;
   height: 28%;
@@ -368,6 +396,7 @@
 .chart-bars i:nth-child(4n) { height: 84%; background: #718af0; }
 .chart-bars i:nth-child(7) { height: 73%; background: #3157e8; }
 
+/* Meratakan label kategori di bawah grafik. */
 .chart-labels {
   display: flex;
   justify-content: space-between;
@@ -376,6 +405,7 @@
   font-size: 0.58rem;
 }
 
+/* Menempatkan notifikasi kecil mengambang di atas visual hero. */
 .floating-note {
   position: absolute;
   z-index: 2;
@@ -417,6 +447,7 @@
   font-size: 0.62rem;
 }
 
+/* Membuat lencana centang dekoratif pada ilustrasi hero. */
 .floating-check {
   position: absolute;
   top: 39px;
@@ -434,15 +465,18 @@
   font-weight: 800;
 }
 
+/* Menetapkan jarak vertikal umum dan offset untuk tautan ke bagian halaman. */
 .section {
   padding: 96px 0;
   scroll-margin-top: 78px;
 }
 
+/* Memberi latar berbeda agar bagian layanan terpisah dari bagian lain. */
 .services-section {
   background: #f7f8fc;
 }
 
+/* Membatasi dan memusatkan judul serta pengantar setiap bagian. */
 .section-intro {
   max-width: 620px;
   margin: 0 auto 42px;
@@ -454,6 +488,7 @@
   justify-content: center;
 }
 
+/* Mengatur tipografi judul bagian dengan ukuran yang responsif. */
 .section-heading {
   margin: 0;
   color: #14213d;
@@ -463,6 +498,7 @@
   line-height: 1.15;
 }
 
+/* Mengatur lebar, warna, dan jarak teks pengantar bagian. */
 .section-description {
   max-width: 540px;
   margin: 14px auto 0;
@@ -471,12 +507,14 @@
   line-height: 1.8;
 }
 
+/* Menyusun kartu dalam tiga kolom pada tampilan layar lebar. */
 .grid-3 {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
 }
 
+/* Membentuk kartu layanan dengan batas, ruang, bayangan, dan animasi. */
 .service-card {
   min-height: 220px;
   padding: 27px;
@@ -487,12 +525,14 @@
   transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
 }
 
+/* Mengangkat kartu layanan dan memperkuat bayangan saat diarahkan. */
 .service-card:hover {
   transform: translateY(-5px);
   border-color: #d7dfff;
   box-shadow: 0 18px 42px rgba(30, 48, 90, 0.09);
 }
 
+/* Memusatkan ikon layanan di dalam kotak berwarna. */
 .service-icon {
   display: grid;
   width: 48px;
@@ -503,9 +543,11 @@
   font-size: 1.35rem;
 }
 
+/* Memberi warna latar berbeda pada ikon kartu layanan kedua dan ketiga. */
 .service-card:nth-child(2) .service-icon { background: #eaf7f0; }
 .service-card:nth-child(3) .service-icon { background: #fff3e9; }
 
+/* Mengatur jarak dan tipografi judul di setiap kartu layanan. */
 .service-card h3 {
   margin: 21px 0 8px;
   color: #1e2b45;
@@ -513,6 +555,7 @@
   letter-spacing: -0.025em;
 }
 
+/* Menata deskripsi kartu dan menjaga tinggi minimum agar sejajar. */
 .service-card p {
   min-height: 48px;
   margin: 0;
@@ -521,6 +564,7 @@
   line-height: 1.7;
 }
 
+/* Menata tautan aksi kecil di dalam kartu layanan. */
 .text-link {
   display: inline-flex;
   align-items: center;
@@ -531,10 +575,12 @@
   font-weight: 750;
 }
 
+/* Menjaga latar bagian tim tetap putih. */
 .team-section {
   background: white;
 }
 
+/* Menyusun kartu anggota tim dalam kisi tiga kolom. */
 .team-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -543,6 +589,7 @@
   margin: 0 auto;
 }
 
+/* Membentuk kartu profil anggota tim dengan isi rata tengah. */
 .team-card {
   padding: 26px;
   border: 1px solid #e9edf5;
@@ -551,6 +598,7 @@
   text-align: center;
 }
 
+/* Membuat foto anggota berbentuk lingkaran dengan ukuran seragam. */
 .team-card img {
   display: block;
   width: 112px;
@@ -561,22 +609,26 @@
   background: #f2f4f9;
 }
 
+/* Mengatur nama anggota tim pada kartu profil. */
 .team-card h4 {
   margin: 0 0 5px;
   color: #1e2b45;
   font-size: 1rem;
 }
 
+/* Menata jabatan atau keterangan singkat anggota tim. */
 .team-card p {
   margin: 0;
   color: #8290a4;
   font-size: 0.86rem;
 }
 
+/* Memberi latar lembut pada bagian kontak. */
 .contact-section {
   background: #f7f8fc;
 }
 
+/* Membagi bagian kontak menjadi kolom informasi dan formulir. */
 .contact-layout {
   display: grid;
   grid-template-columns: 0.9fr 1.1fr;
@@ -592,6 +644,7 @@
   margin-inline: 0;
 }
 
+/* Menyusun petunjuk kontak beserta ikon aksennya. */
 .contact-prompt {
   display: flex;
   align-items: center;
@@ -607,6 +660,7 @@
   font-size: 1.25rem;
 }
 
+/* Membentuk panel formulir kontak sebagai kartu putih. */
 .contact-card {
   padding: 34px;
   border: 1px solid #e9edf5;
@@ -615,6 +669,7 @@
   box-shadow: 0 20px 55px rgba(30, 48, 90, 0.07);
 }
 
+/* Menata judul formulir kontak. */
 .contact-card h3 {
   margin: 0;
   color: #1e2b45;
@@ -622,18 +677,21 @@
   letter-spacing: -0.035em;
 }
 
+/* Mengatur teks pengantar singkat di atas kolom formulir. */
 .form-intro {
   margin: 7px 0 24px;
   color: #8591a4;
   font-size: 0.88rem;
 }
 
+/* Menyusun label dan kolom formulir secara vertikal. */
 .contact-form {
   display: flex;
   flex-direction: column;
   align-items: stretch;
 }
 
+/* Menata label agar mudah dibedakan dari kolom input. */
 .contact-label {
   margin: 13px 0 7px;
   color: #49566d;
@@ -641,6 +699,7 @@
   font-weight: 700;
 }
 
+/* Menyamakan tampilan, ukuran, dan fokus kolom input formulir. */
 .contact-input {
   width: 100%;
   min-height: 47px;
@@ -655,26 +714,31 @@
   transition: border-color 160ms ease, box-shadow 160ms ease;
 }
 
+/* Menggunakan warna lebih lembut untuk teks petunjuk di kolom input. */
 .contact-input::placeholder {
   color: #a4adbb;
 }
 
+/* Menampilkan indikator visual saat kolom formulir sedang aktif. */
 .contact-input:focus {
   outline: none;
   border-color: #718af0;
   box-shadow: 0 0 0 4px rgba(49, 87, 232, 0.1);
 }
 
+/* Memberi tinggi khusus pada area pesan dan mengizinkan ubah ukuran vertikal. */
 .contact-textarea {
   min-height: 118px;
   resize: vertical;
 }
 
+/* Menempatkan tombol kirim di awal baris dan memberi jarak dari input. */
 .contact-button {
   align-self: flex-start;
   margin-top: 21px;
 }
 
+/* Menampilkan pesan status formulir dengan warna hijau. */
 .form-status {
   margin: 15px 0 0;
   color: #28734f;
@@ -682,6 +746,7 @@
   line-height: 1.6;
 }
 
+/* Menata catatan kecil yang muncul di bawah formulir. */
 .form-note {
   margin: 12px 0 0;
   color: #929db0;
@@ -689,12 +754,14 @@
   line-height: 1.6;
 }
 
+/* Membuat footer gelap dengan jarak dalam yang cukup. */
 .footer {
   padding: 26px 0;
   background: #14213d;
   color: #aeb8cc;
 }
 
+/* Menyusun merek, informasi hak cipta, dan tautan footer. */
 .footer-inner {
   display: flex;
   align-items: center;
@@ -702,6 +769,7 @@
   gap: 20px;
 }
 
+/* Menyesuaikan warna dan ukuran merek ketika ditampilkan di footer. */
 .footer-brand {
   color: white;
   font-size: 1rem;
@@ -719,6 +787,7 @@
   color: #8da2ff;
 }
 
+/* Menata teks informasi dan tautan kembali ke bagian atas di footer. */
 .footer-inner p,
 .back-to-top {
   margin: 0;
@@ -730,6 +799,7 @@
   color: white;
 }
 
+/* Menyesuaikan hero dan jarak bagian untuk tablet atau layar menengah. */
 @media (max-width: 850px) {
   .hero-section { padding: 70px 0 75px; }
   .hero-layout { grid-template-columns: 1fr 0.9fr; gap: 20px; }
@@ -740,6 +810,7 @@
   .contact-layout { gap: 36px; }
 }
 
+/* Menyusun navigasi, kartu, formulir, dan footer untuk layar ponsel. */
 @media (max-width: 680px) {
   .container { width: min(100% - 36px, 520px); }
   .navbar { min-height: 68px; }
@@ -785,6 +856,7 @@
   .footer-inner p { order: 3; width: 100%; }
 }
 
+/* Mengurangi animasi ketika pengguna mengaktifkan preferensi gerakan minim. */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
